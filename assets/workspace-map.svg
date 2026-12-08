@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <title>JuanJose-x workspace map</title>
+  <rect width="1200" height="340" rx="8" fill="#F2F1E9"/>
+  <path d="M0 68H1200M0 136H1200M0 204H1200M0 272H1200M120 0V340M240 0V340M360 0V340M480 0V340M600 0V340M720 0V340M840 0V340M960 0V340M1080 0V340" stroke="#E4E3D9" stroke-width="1"/>
+  <path d="M66 242H244C284 242 306 220 306 180V128C306 90 328 68 366 68H484C526 68 548 90 548 132V198C548 238 570 260 610 260H728C768 260 790 238 790 198V154C790 114 812 92 852 92H1038" stroke="#334EC8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66 242H176C214 242 236 220 236 182V154C236 116 258 94 296 94H350" stroke="#D96E4A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M610 260H836C876 260 898 238 898 198V186C898 148 920 126 958 126H1116" stroke="#5B8C67" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="66" cy="242" r="13" fill="#F2F1E9" stroke="#172A36" stroke-width="5"/>
+  <circle cx="366" cy="68" r="13" fill="#F2F1E9" stroke="#334EC8" stroke-width="5"/>
+  <circle cx="296" cy="94" r="11" fill="#F2F1E9" stroke="#D96E4A" stroke-width="5"/>
+  <circle cx="610" cy="260" r="14" fill="#172A36"/>
+  <circle cx="852" cy="92" r="13" fill="#F2F1E9" stroke="#334EC8" stroke-width="5"/>
+  <circle cx="958" cy="126" r="11" fill="#F2F1E9" stroke="#5B8C67" stroke-width="5"/>
+  <circle cx="1038" cy="92" r="17" fill="#F2F1E9" stroke="#172A36" stroke-width="5"/>
+  <path d="M1028 92H1048M1038 82V102" stroke="#172A36" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 42H180" stroke="#172A36" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 52H146" stroke="#A8A89D" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1060 286H1128" stroke="#172A36" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1060 296H1104" stroke="#A8A89D" stroke-width="3" stroke-linecap="round"/>
+</svg>
